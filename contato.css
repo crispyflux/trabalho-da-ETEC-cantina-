@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: wheat;
+    font-family: Arial, sans-serif;
+    color: #222222;
+}
+
+.topo {
+    background-color: rgb(214, 177, 108);
+  
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    margin: 0px 50px;
+  }
+  .logo {
+    width: 50px;
+  }
+  ul {
+    display: flex;
+    gap: 70px;
+    list-style: none;
+    align-items: center;
+  }
+  a {
+    text-decoration: none;
+    color: black;
+    transition: 0.5s;
+  }
+  a:hover {
+    background-color: rgb(104, 70, 8);
+    border-radius: 30px;
+    transform: scale(1.1);
+    color: white;
+  }
+
+.pagina {
+    background-color: rgb(214, 177, 108);
+    width: 80%;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+    margin-top: 200px;
+}
+
+
+
+.titulo {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.titulo h1 {
+    font-size: 28px;
+}
+
+
+
+.conteudo {
+    display: flex;
+    width: 100%;
+}
+
+
+
+
+.informacoes {
+    width: 50%;
+    padding: 20px;
+    border: 1px solid wheat;
+}
+
+.informacoes h2 {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.informacoes img {
+    width: 100px;
+    margin-bottom: 20px;
+}
+
+.informacoes p {
+    margin-bottom: 12px;
+}
+
+
+
+.formulario {
+    width: 50%;
+    padding: 20px;
+    border: 1px solid wheat;
+}
+
+.formulario h2 {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.formulario label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #bbbbbb;
+    border-radius: 5px;
+}
+
+
+
+.formulario textarea {
+    height: 100px;
+}
+
+
+
+
+.check {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.check input {
+    width: auto;
+    margin-right: 8px;
+}
+
+.check label {
+    margin: 0;
+}
+
+
+
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #222222;
+    color: white;
+    border: 1px solid #222222;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #444444;
+}
+footer {
+    background-color: rgb(214, 177, 108);
+  height: 40px;
+    
+    margin-top: 77px;
+    text-align: center;
+    align-items: center;
+
+}
